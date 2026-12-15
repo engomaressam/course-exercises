@@ -11,6 +11,10 @@ Small exercises from two IBM courses on Coursera, kept together here so they sta
 
 Both were published in August 2025 on another GitHub account and moved here in October 2026. Graded assignment answers that sat next to the notebook were not copied.
 
+## License
+
+MIT. See `LICENSE`. `git-and-github-final-project/` keeps its own Apache-2.0 licence, because its script is IBM's sample.
+
 ---
 
 Omar Essam El Sherbiny · [omaressam.web.app](https://omaressam.web.app) · [LinkedIn](https://www.linkedin.com/in/omar-essam-el-sherbiny-b602279b/)
